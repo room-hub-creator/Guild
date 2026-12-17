@@ -1,0 +1,6 @@
+{
+  "name": "URSU Rukara Campus Digital Directory",
+  "description": "Official digital directory for the University of Rwanda Students' Union (URSU), Rukara Campus — connecting authenticated campus members with Guild Council leaders and Class Representatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
